@@ -1,0 +1,5 @@
+{
+  "name": "AI Deck Generator",
+  "description": "Generate a multi-slide presentation deck from a single text prompt using AI.",
+  "requestFramePermissions": []
+}
